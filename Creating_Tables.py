@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 DB_URL = os.getenv(
-    "DB_URL", "postgresql://killuahlp:624203@localhost:9746/otaku_hub")
+    "DB_URL", "")
 
 if not DB_URL:
     raise RuntimeError("DB_URL environment variable must be set!")
